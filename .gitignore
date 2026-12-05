@@ -1,0 +1,20 @@
+#dataset 
+dataset/creditcard.csv
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac System Files
+.DS_Store
+
+# IDE
+.vscode/
+
